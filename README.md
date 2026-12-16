@@ -1,5 +1,7 @@
 # Mohammed Rafeeq
 
+**AI & Machine Learning Engineer**
+
 Final-year AI & ML student at Menoufia University, Egypt. I build models that come with their own evidence: measured on a held-out set, shipped somewhere you can open, and honest about where they break.
 
 ML and data-science intern at Datheon (remote).
