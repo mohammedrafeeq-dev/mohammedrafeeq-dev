@@ -1,117 +1,29 @@
-<h1 align="center">Hi 👋, I'm Mohammed Rafeeq</h1>
-<h3 align="center">AI & Machine Learning Engineer</h3>
+# Mohammed Rafeeq
 
-<p align="center">
-  <img src="https://1834867140.rsc.cdn77.org/wp-content/uploads/2023/09/troidoai-1.gif-1.gif" width="420" alt="AI animation"/>
-</p>
+Final-year AI & ML student at Menoufia University, Egypt. I build models that come with their own evidence: measured on a held-out set, shipped somewhere you can open, and honest about where they break.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mohammedrafeeq-dev&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views"/>
-</p>
+ML and data-science intern at Datheon (remote).
 
----
+## Three things I've built
 
-## 👨‍💻 About Me
-- AI & Machine Learning Engineer focused on building **data-driven intelligent systems**  
-- Strong foundation in **Deep Learning, Computer Vision & Data Science**  
-- Experienced with **Python, C++ and Java**  
-- Passionate about turning complex data into **practical, real-world solutions**  
-- Comfortable working across **software, data, and hardware**  
+**RetainAI**: churn prediction on 15,000 customer records. Three models compared, metrics committed as JSON and read by the app. XGBoost reaches ROC-AUC 0.886 and recall 0.807 on a 3,000-row held-out set, at precision 0.517: of the 717 customers it flags, 346 did not churn. That trade is the interesting part, and the README says what it costs.
+→ [code](https://github.com/mohammedrafeeq-dev/RetainAI) | [live app](https://retainai.streamlit.app/)
 
----
+**GlucoScope**: diabetes risk from 8 clinical inputs on the Pima dataset, with SHAP values and a PDF report that say why the score moved. ROC-AUC 0.812 on a held-out test set. A portfolio demo, not a medical device.
+→ [code](https://github.com/mohammedrafeeq-dev/glucoscope-ai) | [live app](https://glucoscope-ai.streamlit.app/)
 
-## 🧠 Current Focus
-- Machine Learning & Deep Learning model development  
-- Computer Vision applications using **OpenCV**  
-- Data analysis and visualization  
-- Deploying ML models using **Flask**  
-- Experimenting with **Arduino + AI** integrations  
+**Football IQ AI**: players and the ball tracked through match video with YOLO and ByteTrack, and the two teams separated by jersey colour. Sprint 1 of 4: detection, tracking and clustering are built; pitch mapping, speed and distance are not.
+→ [code](https://github.com/mohammedrafeeq-dev/football-iq-ai)
 
----
+## What I work with
 
-## 🧰 Tech Stack
+Python, SQL, scikit-learn, XGBoost, pandas, OpenCV and Ultralytics, Streamlit, Flask, Celery, Docker, Git and GitHub Actions.
 
-### 🧑‍💻 Programming Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=python" />
-  <img src="https://skillicons.dev/icons?i=cpp" />
-  <img src="https://skillicons.dev/icons?i=java" />
-</p>
+Each of these is in a repository here. If a tool is not on the list, I have not shipped anything with it.
 
----
+## What I am not
 
-### 🎨 Frontend Development
-<p>
-  <img src="https://skillicons.dev/icons?i=html" />
-  <img src="https://skillicons.dev/icons?i=css" />
-</p>
+No production traffic, no papers, no model trained from scratch at scale. What I have is a habit of measuring before claiming, and writing down what did not work.
 
----
-
-### 🤖 AI / Machine Learning
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow" />
-  <img src="https://skillicons.dev/icons?i=pytorch" />
-  <img src="https://skillicons.dev/icons?i=opencv" />
-</p>
-
-- Pandas  
-- NumPy  
-- Scikit-learn  
-- Seaborn  
-
----
-
-### ⚙️ Frameworks
-<p>
-  <img src="https://skillicons.dev/icons?i=flask" />
-</p>
-
----
-
-### 🗄️ Databases
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql" />
-</p>
-
-- Oracle  
-
----
-
-### 🛠️ Tools & Software
-<p>
-  <img src="https://skillicons.dev/icons?i=linux" />
-  <img src="https://skillicons.dev/icons?i=git" />
-  <img src="https://skillicons.dev/icons?i=arduino" />
-</p>
-
-- MATLAB  
-
----
-
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img 
-    src="https://github-readme-streak-stats.herokuapp.com/?user=mohammedrafeeq-dev&theme=tokyonight&hide_border=true"
-    alt="GitHub streak"
-  />
-</p>
-
----
-
-## 📫 Let’s Connect
-<p align="left">
-  <a href="https://github.com/mohammedrafeeq-dev" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" height="45" />
-  </a>
-  <a href="mailto:mohammed.rafeeq.ai50@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" height="45" />
-  </a>
-  <a href="https://www.linkedin.com/in/mohammed-rafeeq-dev/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
-  </a>
-</p>
-
-
+Portfolio: https://mohammed-rafeeq.netlify.app
+Email: mohammed.rafeeq.ai50@gmail.com | [LinkedIn](http://www.linkedin.com/in/mohammed-rafeeq-dev)
