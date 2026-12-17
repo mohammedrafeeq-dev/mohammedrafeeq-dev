@@ -25,5 +25,5 @@ These are the tools my public projects actually use.
 
 No model of mine is serving real users yet, no papers, and nothing trained from scratch at scale. What I have is a habit of measuring before claiming, and writing down what did not work.
 
-Portfolio: https://mohammed-rafeeq.netlify.app
+Portfolio: https://mohammed-rafeeq.vercel.app
 Email: mohammed.rafeeq.ai50@gmail.com | [LinkedIn](http://www.linkedin.com/in/mohammed-rafeeq-dev)
