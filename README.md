@@ -2,7 +2,7 @@
 
 **AI & Machine Learning Engineer**
 
-Final-year AI & ML student at Menoufia University, Egypt. I build models that come with their own evidence: measured on a held-out set, shipped somewhere you can open, and honest about where they break.
+Final-year AI & ML student at Menoufia University, Egypt. I build models that come with their own evidence: measured on a held-out set, live as demos on Streamlit's community cloud, and honest about where they break.
 
 ## Three things I've built
 
@@ -17,13 +17,13 @@ Final-year AI & ML student at Menoufia University, Egypt. I build models that co
 
 ## What I work with
 
-Python, SQL, scikit-learn, XGBoost, pandas, OpenCV and Ultralytics, Streamlit, Flask, Celery, Docker, Git and GitHub Actions.
+Python, scikit-learn, XGBoost, pandas, OpenCV and Ultralytics, Streamlit, Flask, Celery, Docker, Git and GitHub Actions.
 
-Each of these is in a repository here. If a tool is not on the list, I have not shipped anything with it.
+These are the tools my public projects actually use.
 
 ## What I am not
 
-No production traffic, no papers, no model trained from scratch at scale. What I have is a habit of measuring before claiming, and writing down what did not work.
+No model of mine is serving real users yet, no papers, and nothing trained from scratch at scale. What I have is a habit of measuring before claiming, and writing down what did not work.
 
 Portfolio: https://mohammed-rafeeq.netlify.app
 Email: mohammed.rafeeq.ai50@gmail.com | [LinkedIn](http://www.linkedin.com/in/mohammed-rafeeq-dev)
