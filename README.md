@@ -4,8 +4,6 @@
 
 Final-year AI & ML student at Menoufia University, Egypt. I build models that come with their own evidence: measured on a held-out set, shipped somewhere you can open, and honest about where they break.
 
-ML and data-science intern at Datheon (remote).
-
 ## Three things I've built
 
 **RetainAI**: churn prediction on 15,000 customer records. Three models compared, metrics committed as JSON and read by the app. XGBoost reaches ROC-AUC 0.886 and recall 0.807 on a 3,000-row held-out set, at precision 0.517: of the 717 customers it flags, 346 did not churn. That trade is the interesting part, and the README says what it costs.
