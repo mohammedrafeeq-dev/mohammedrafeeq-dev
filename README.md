@@ -2,7 +2,7 @@
 
 **AI & Machine Learning Engineer**
 
-Final-year AI student at Menoufia University, Egypt. I build and evaluate machine learning models, computer vision prototypes and LLM-enabled web applications. I’m open to international and remote AI engineering opportunities.
+I build and evaluate machine learning models, computer vision prototypes and LLM-enabled web applications. My experience includes a Generative AI internship at CIB Egypt and applied machine learning training through DEPI. I’m open to international and remote AI engineering opportunities.
 
 [Portfolio](https://mohammed-rafeeq.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mohammed-rafeeq-dev/) · [Email](mailto:mohammed.rafeeq.ai50@gmail.com)
 
