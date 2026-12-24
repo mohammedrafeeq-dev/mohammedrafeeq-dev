@@ -2,28 +2,32 @@
 
 **AI & Machine Learning Engineer**
 
-Final-year AI & ML student at Menoufia University, Egypt. I build models that come with their own evidence: measured on a held-out set, live as demos on Streamlit's community cloud, and honest about where they break.
+Final-year AI student at Menoufia University, Egypt. I build and evaluate machine learning models, computer vision prototypes and LLM-enabled web applications. I’m open to international and remote AI engineering opportunities.
 
-## Three things I've built
+[Portfolio](https://mohammed-rafeeq.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/mohammed-rafeeq-dev/) · [Email](mailto:mohammed.rafeeq.ai50@gmail.com)
 
-**RetainAI**: churn prediction on 15,000 customer records. Three models compared, metrics committed as JSON and read by the app. XGBoost reaches ROC-AUC 0.886 and recall 0.807 on a 3,000-row held-out set, at precision 0.517: of the 717 customers it flags, 346 did not churn. That trade is the interesting part, and the README says what it costs.
-→ [code](https://github.com/mohammedrafeeq-dev/RetainAI) | [live app](https://retainai.streamlit.app/)
+## Selected projects
 
-**GlucoScope**: diabetes risk from 8 clinical inputs on the Pima dataset, with SHAP values and a PDF report that say why the score moved. ROC-AUC 0.812 on a held-out test set. A portfolio demo, not a medical device.
-→ [code](https://github.com/mohammedrafeeq-dev/glucoscope-ai) | [live app](https://glucoscope-ai.streamlit.app/)
+### [RetainAI](https://github.com/mohammedrafeeq-dev/RetainAI) — Customer churn prediction
+Compared logistic regression, random forest and XGBoost on 15,000 customer records. The corrected evaluation fits preprocessing and SMOTE within training folds. XGBoost achieved ROC-AUC **0.887**, recall **0.813** and precision **0.517** on 3,000 held-out records. The live app serves the archived model; the corrected metrics are reported separately.
 
-**Football IQ AI**: players and the ball tracked through match video with YOLO and ByteTrack, and the two teams separated by jersey colour. Sprint 1 of 4: detection, tracking and clustering are built; pitch mapping, speed and distance are not.
-→ [code](https://github.com/mohammedrafeeq-dev/football-iq-ai)
+[Live demo](https://retainai.streamlit.app/) · [Evaluation metrics](https://github.com/mohammedrafeeq-dev/RetainAI/blob/main/models/metrics_corrected_rerun.json)
 
-## What I work with
+### [AI Task Manager](https://github.com/mohammedrafeeq-dev/ai-task-manager) — LLM-enabled web application
+Built a Flask and HTMX task application with plain-language task entry, a dashboard and PDF export. AI features require an OpenAI API key.
 
-Python, scikit-learn, XGBoost, pandas, OpenCV and Ultralytics, Streamlit, Flask, Celery, Docker, Git and GitHub Actions.
+### [Real Estate Price Predictor](https://github.com/mohammedrafeeq-dev/AI_Real_Estate_Predictor) — Browser ML
+Exported a linear regression model for local browser inference. On 292 held-out Ames Housing sales, the browser function recorded **R² 0.667** and **MAE $33,286**.
 
-These are the tools my public projects actually use.
+[Live demo](https://rafeeq-real-estate-predictor.vercel.app/)
 
-## What I am not
+### [Computer Vision Tracking](https://github.com/mohammedrafeeq-dev/football-iq-ai) — Detection and tracking prototype
+Combined YOLO, ByteTrack and OpenCV for object detection, identity tracking and team clustering in match video. The current prototype does not include pitch mapping or ground-truth accuracy evaluation.
 
-No model of mine is serving real users yet, no papers, and nothing trained from scratch at scale. What I have is a habit of measuring before claiming, and writing down what did not work.
+## Technical toolkit
 
-Portfolio: https://mohammed-rafeeq.vercel.app
-Email: mohammed.rafeeq.ai50@gmail.com | [LinkedIn](http://www.linkedin.com/in/mohammed-rafeeq-dev)
+Python · scikit-learn · XGBoost · pandas · OpenCV · Ultralytics · Flask · HTMX · Streamlit · Celery · Docker · Git · GitHub Actions
+
+## More work
+
+[GlucoScope](https://github.com/mohammedrafeeq-dev/glucoscope-ai) explores explainable classification on a public benchmark as an educational demo. Further case studies and project links are available in the [portfolio](https://mohammed-rafeeq.vercel.app/).
